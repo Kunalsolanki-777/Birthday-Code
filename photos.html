@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mirror of Memories</title>
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(to right, #fce4ec, #e1f5fe);
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 48px;
+      color: #a300ff;
+      margin-bottom: 30px;
+    }
+
+    .unlock-box, .carousel {
+      background: #fff0f5;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      display: inline-block;
+    }
+
+    .unlock-box {
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .unlock-box:hover {
+      transform: scale(1.03);
+    }
+
+    .carousel {
+      display: none;
+      position: relative;
+    }
+
+    .carousel img {
+      height: 400px;
+      border-radius: 15px;
+    }
+
+    .arrow {
+      font-size: 30px;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: white;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      line-height: 40px;
+      cursor: pointer;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .left-arrow { left: -60px; }
+    .right-arrow { right: -60px; }
+
+    .download {
+      margin-top: 20px;
+      background: hotpink;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    .caption {
+      margin-top: 15px;
+      font-style: italic;
+      font-size: 16px;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Mirror of Memories</h1>
+
+  <!-- Unlock box -->
+  <div class="unlock-box" onclick="unlockMemories()">
+    <img src="https://em-content.zobj.net/thumbs/240/twitter/322/heart-decoration_1f49f.png" alt="Heart">
+    <p>Click to unlock memories</p>
+  </div>
+
+  <div>
+  </div>
+
+  <!-- Image Carousel -->
+  <div class="carousel" id="carousel">
+    <div class="arrow left-arrow" onclick="prevImage()">&#8592;</div>
+    <img id="memoryImg" src="memory1.jpg" alt="Memory">
+    <div class="arrow right-arrow" onclick="nextImage()">&#8594;</div>
+    <div class="caption" id="caption">That moment... when time stood still</div>
+    <button class="download" onclick="downloadImage()">💖 Download this memory</button>
+  </div>
+</div>
+
+<script>
+  const images = [
+    { src: "memory1.jpg", caption: "That moment... when time stood still" },
+    { src: "memory2.jpg", caption: "The day we smiled endlessly" },
+    { src: "memory3.jpg", caption: "A sunset worth a thousand words" }
+  ];
+
+  let current = 0;
+
+  function unlockMemories() {
+    document.querySelector('.unlock-box').style.display = 'none';
+    document.getElementById('carousel').style.display = 'inline-block';
+    showImage(current);
+  }
+
+  function showImage(index) {
+    const img = document.getElementById('memoryImg');
+    const caption = document.getElementById('caption');
+    img.src = images[index].src;
+    caption.textContent = images[index].caption;
+  }
+
+  function prevImage() {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+  }
+
+  function nextImage() {
+    current = (current + 1) % images.length;
+    showImage(current);
+  }
+
+  function downloadImage() {
+    const link = document.createElement('a');
+    link.href = images[current].src;
+    link.download = 'memory.jpg';
+    link.click();
+  }
+</script>
+</body>
+</html>

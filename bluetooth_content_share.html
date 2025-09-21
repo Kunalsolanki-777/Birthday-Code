@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday My Love! 💖 - Light Up My Life</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f111c;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    #intro-screen {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: #0f111c;
+      color: white;
+    }
+
+    .title {
+      font-family: 'Brush Script MT', cursive;
+      font-size: 3rem;
+      color: #eaeaea;
+      margin-bottom: 40px;
+    }
+
+    #startBtn {
+      padding: 15px 40px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 50px;
+      background: linear-gradient(90deg, #f767a3, #8257e5);
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+      transition: transform 0.2s ease-in-out;
+    }
+
+    #startBtn:hover {
+      transform: scale(1.05);
+    }
+
+    #birthday-message {
+      min-height: 100vh;
+      background: linear-gradient(145deg, #8360c3, #2ebf91);
+      background-image: url('https://www.transparenttextures.com/patterns/confetti.png');
+      padding: 50px 20px;
+      box-sizing: border-box;
+      display: none;
+    }
+
+    .header-banner {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: bold;
+      background: linear-gradient(to right, #ff4e8e, #a833ff);
+      color: white;
+      padding: 15px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .message-card {
+      max-width: 700px;
+      background: white;
+      border-radius: 25px;
+      margin: auto;
+      padding: 40px;
+      box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+    }
+
+    .message-card h2 {
+      font-family: 'Brush Script MT', cursive;
+      font-size: 2rem;
+      text-align: center;
+      color: #9933ff;
+      margin-bottom: 20px;
+      border-bottom: 3px solid #cc99ff;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .message-card p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .message-card .wish {
+      text-align: center;
+      color: #e91e63;
+      font-family: 'Brush Script MT', cursive;
+      font-size: 1.4rem;
+    }
+
+    .message-card hr {
+      margin: 20px 0;
+      border: none;
+      border-top: 2px solid #f2b6d8;
+    }
+
+    .message-card .signature {
+      text-align: center;
+      font-style: italic;
+      color: #9933ff;
+    }
+
+    .message-card .from {
+      font-family: 'Brush Script MT', cursive;
+      color: #e91e63;
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- INTRO SCREEN -->
+  <div id="intro-screen">
+    <h1 class="title">Light Up My Life</h1>
+    <button id="startBtn">Turn the Lights On ✨</button>
+  </div>
+
+  <!-- BIRTHDAY MESSAGE -->
+  <div id="birthday-message">
+    <div class="header-banner">
+      🎉 Happy Birthday Madam Ji 🎉
+    </div>
+
+    <div class="message-card">
+      <h2>Dear Madam Ji,</h2>
+      <p>
+        On this special day, I want to take a moment to celebrate not just your birthday,
+        but the incredible person you are. Your presence lights up every room you enter,
+        just like how you've lit up our lives.
+      </p>
+      <p>
+        Your kindness, wisdom, and beautiful spirit inspire everyone around you.
+        You have this magical way of making ordinary moments feel extraordinary,
+        and today is all about celebrating the magic that is uniquely you.
+      </p>
+      <p>
+        May this new year of your life be filled with endless joy, beautiful surprises,
+        and all the happiness your heart can hold. You deserve nothing but the very best
+        that life has to offer.
+      </p>
+
+      <p class="wish">Wishing you the most wonderful birthday! 🎂✨</p>
+
+      <hr>
+
+      <p class="signature">
+        With love and warm wishes,<br />
+        <span class="from">Someone who cares about you ❤️</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    const startBtn = document.getElementById("startBtn");
+    const intro = document.getElementById("intro-screen");
+    const message = document.getElementById("birthday-message");
+
+    startBtn.addEventListener("click", () => {
+      intro.style.display = "none";
+      message.style.display = "block";
+    });
+  </script>
+
+</body>
+</html>

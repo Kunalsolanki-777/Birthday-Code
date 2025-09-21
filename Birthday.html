@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday💖</title>
+   <style>
+    body {
+      margin: 0;
+      background: skyblue;
+      overflow: hidden;
+    }
+
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 60px;
+      height: 80px;
+      background: red;
+      border-radius: 50% 50% 50% 50%;
+      animation: floatUp 10s linear infinite;
+    }
+
+    .balloon::after {
+      content: '';
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      width: 2px;
+      height: 20px;
+      background: black;
+      transform: translateX(-50%);
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) translateX(0);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-120vh) translateX(20px);
+        opacity: 0;
+      }
+    }
+  </style>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #fcdde8, #fbd6e3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.6);
+      padding: 40px;
+      border-radius: 30px;
+      box-shadow: 0 8px 20px rgba(255, 105, 180, 0.3);
+      text-align: center;
+      max-width: 600px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #d63384;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 5px rgba(255, 105, 180, 0.5);
+    }
+
+    .icons {
+      font-size: 2em;
+      margin: 10px 0;
+    }
+
+    h2 {
+      font-size: 1.4em;
+      color: #a2005a;
+      margin: 20px 0;
+    }
+
+    p {
+      font-size: 1.1em;
+      color: #b3005f;
+      font-style: italic;
+    }
+
+    .btn {
+      margin-top: 30px;
+      background: #ff4d88;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1.2em;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(255, 0, 102, 0.3);
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #e60073;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Happy Birthday </h1>
+    <div class="icons">💗 🧸</div>
+    <h2>To the most amazing woman</h2>
+    <p>"Every moment with you is a gift, and today we celebrate the greatest gift of all – YOU! 🌹"</p>
+    <button class="btn"<button onclick="window.location.href='memories.html'">Begin Your Surprise! 💖</button>
+</button>
+
+  </div>
+
+
+  </audio>
+</body>
+</html>

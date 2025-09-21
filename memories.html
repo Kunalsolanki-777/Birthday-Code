@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday My Love! 💖 - Mirror of Memories</title>
+  <style>
+  
+    body {
+      margin: 0;
+      background: skyblue;
+      overflow: hidden;
+    }
+
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 60px;
+      height: 80px;
+      background: red;
+      border-radius: 50% 50% 50% 50%;
+      animation: floatUp 10s linear infinite;
+    }
+
+    .balloon::after {
+      content: '';
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      width: 2px;
+      height: 20px;
+      background: black;
+      transform: translateX(-50%);
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) translateX(0);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-120vh) translateX(20px);
+        opacity: 0;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #ffe6f0, #e6e6ff);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 3em;
+      font-weight: bold;
+      background: linear-gradient(to right, #d63384, #9933ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 30px;
+    }
+
+    .memory-box {
+      background: rgba(255, 255, 255, 0.6);
+      padding: 40px;
+      border-radius: 30px;
+      box-shadow: 0 8px 25px rgba(153, 51, 255, 0.2);
+    }
+
+    .unlock-box {
+      background: linear-gradient(to bottom right, #ffd6ec, #e6d6ff);
+      border-radius: 20px;
+      padding: 80px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .unlock-box:hover {
+      transform: scale(1.05);
+    }
+
+    .unlock-box img {
+      width: 60px;
+      margin-bottom: 10px;
+    }
+
+    .unlock-box span {
+      font-size: 1.1em;
+      color: #333;
+    }
+
+    .next-button {
+      position: absolute;
+      bottom: 30px;
+      right: 30px;
+      background: #ff4d88;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      padding: 12px 24px;
+      font-size: 1em;
+      box-shadow: 0 4px 15px rgba(255, 0, 102, 0.3);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .next-button:hover {
+      background: #e60073;
+    }
+
+    
+    .btn {
+      margin-top: 30px;
+      background: #ff4d88;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1.2em;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(255, 0, 102, 0.3);
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #e60073;
+    }
+
+    .music-icon {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 1.8em;
+      background: rgba(255, 255, 255, 0.5);
+      border-radius: 50%;
+      padding: 10px;
+      cursor: pointer;
+    }
+
+    .floating-heart {
+      position: absolute;
+      width: 25px;
+      height: 25px;
+      background-image: url('https://emoji.slack-edge.com/T02F62E1J/heart-pink/13c9f4de1cf3c827.png');
+      background-size: cover;
+      animation: float 6s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) rotate(0); }
+      50% { transform: translateY(-20px) rotate(10deg); }
+      100% { transform: translateY(0) rotate(-10deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Mirror of Memories</h1>
+
+  <div class="memory-box">
+    <div class="unlock-box" onclick="alert('Memory Unlocked! 💖')">
+      <img src="https://em-content.zobj.net/thumbs/240/twitter/322/heart-decoration_1f49f.png" alt="Heart">
+      <span>Click to unlock memories</span>
+      <button class="btn"<button onclick="window.location.href='photos.html'">unlock the memories</button>
+</button>
+    </div>
+  </div>
+
+  
+    <div class="music-icon">🎵</button>
+</button>
+    
+     
+  </div>
+
+  <button class="btn"<button onclick="window.location.href='bluetooth_content_share.html'">Next Button💖</button>
+</button>
+
+  <!-- Floating hearts -->
+  <div class="floating-heart" style="top: 20%; left: 10%;"></div>
+  <div class="floating-heart" style="top: 70%; left: 80%; animation-delay: 1s;"></div>
+  <div class="floating-heart" style="top: 50%; left: 50%; animation-delay: 2s;"></div>
+
+</body>
+</html>
